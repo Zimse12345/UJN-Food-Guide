@@ -1,0 +1,51 @@
+{
+  "publisher": "济南大学",
+  "pageTitle": "校园风光",
+  "pageUrl": "https://www.ujn.edu.cn/info/1015/325503.htm",
+  "published": "2025-09-25",
+  "images": [
+    {
+      "file": "campus-1.jpg",
+      "sha256": "37ee7d1adcd22650d86168dac6417cf19bf684da37cc955f625288d61f18fa54"
+    },
+    {
+      "file": "campus-2.jpg",
+      "sha256": "6e3f4f584713ab62ab9d69806184d1a60eb3e79e612b7f3c4c491393b19d4484",
+      "imageUrl": "https://www.ujn.edu.cn/__local/9/D5/7F/6894DE515F293307417CB451DC2_AAAE1CCA_1C210.jpg",
+      "added": "2026-11-18",
+      "description": "绿树掩映的济南大学白色教学楼"
+    },
+    {
+      "file": "campus-3.jpg",
+      "sha256": "9bba2f0d60962b40281ff8a6f1e3487f94df52aa8065457aff60e5573f49efc1"
+    },
+    {
+      "file": "campus-4.jpg",
+      "sha256": "f792751e326a574a28c24584d48544a4b3dfabfd7a5ab242c8c93f4875f783fb",
+      "imageUrl": "https://www.ujn.edu.cn/__local/A/69/BF/2E6B7A19EF0E322FAC8EDE9563A_815CE445_8C520.jpg",
+      "added": "2026-11-17",
+      "description": "校园红色拱廊与绿树"
+    },
+    {
+      "file": "campus-5.jpg",
+      "sha256": "895796c2114a2f1ec5b4305cf7de5d0cbf7afea5a2245fbd9224e09dd4879d5c",
+      "imageUrl": "https://www.ujn.edu.cn/__local/1/8C/46/5EFA1896F91EEB52B9401D20312_193E7D50_7D850.jpg",
+      "added": "2026-11-18",
+      "description": "济南大学校园中的黄顶亭阁与绿树"
+    },
+    {
+      "file": "campus-6.jpg",
+      "sha256": "d9722eb758b3eebe828842527abbb601c4298bc603a2b51d9e4e705d5a19c796",
+      "imageUrl": "https://www.ujn.edu.cn/__local/9/0E/1B/19FCD6073C0471EBB0F23F19E3F_67A8A812_44F57.jpg",
+      "added": "2026-11-18",
+      "description": "济南大学校园楼宇与道路的航拍全景"
+    },
+    {
+      "file": "campus-8.jpg",
+      "sha256": "c73f5aad9038d2a09b0eb431f533e2b3292e60a9f0444a32c6db1f5e44a7bc7d",
+      "imageUrl": "https://www.ujn.edu.cn/__local/3/36/07/CFAD7ABD49244573BA9842E1ECC_505E2887_3D1A6.jpg",
+      "added": "2026-11-18",
+      "description": "济南大学校园花形水池与林荫步道的航拍景观"
+    }
+  ]
+}
