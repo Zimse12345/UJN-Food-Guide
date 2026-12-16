@@ -418,7 +418,26 @@ form input[type=file]::file-selector-button { padding: 6px 10px; margin-right: 1
 .header-actions .outline { color: var(--ink); }
 .header-actions .ui-icon { width: 17px; height: 17px; stroke-width: 2; }
 
-/* 校园照片与纸面题头。切换照片时文字、撕边和纸飞机留在原位。 */
+/* 宽屏用顶栏，空间不足时把仓库入口放到页脚。 */
+.github-link {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  color: #27322e; min-height: 40px; min-width: 40px; padding: 0 9px;
+  border-radius: 10px; font: 600 14px/1 var(--body); white-space: nowrap;
+}
+.github-link svg { display: block; fill: currentColor; flex: none; }
+.github-link:hover { color: var(--pine); background: var(--mint); }
+.github-link:active { background: #d9e9df; }
+.footer .github-link { display: none; }
+@media (max-width: 1199px) {
+  .header-actions .github-link span { display: none; }
+}
+@media (max-width: 959px) {
+  .header-actions .github-link { display: none; }
+  .footer .github-link { display: inline-flex; min-height: 44px; padding: 0 5px; font-size: 13px; }
+  .footer .github-link svg { width: 19px; height: 19px; }
+}
+
+/* 校园照片与纸面题头。切换时纸边跟随照片，标题和纸飞机保持原位。 */
 .hero {
   --sheet: #fff1d7;
   --banner-height: clamp(218px, 19.5vw, 308px);
@@ -1198,6 +1217,30 @@ form .choice-control, #whale-settings #whale-model-button {
     <symbol id="i-breakfast" viewBox="0 0 24 24"><path d="M5 12a4.5 4.5 0 0 1 1-8.9h12a4.5 4.5 0 0 1 1 8.9v6.5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2ZM9 12l4-4m-1 7 3-3"/></symbol>
     <symbol id="i-drink" viewBox="0 0 24 24"><path d="m5 8 2 13h10l2-13M3 8h18m-8-1 2-5h4M6 13c5-3 8 3 12 0"/></symbol>
     <symbol id="i-more" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-width="2.5" d="M8 12h.01M12 12h.01M16 12h.01"/></symbol>
+    <!-- GitHub Mark · https://github.com/primer/octicons
+MIT License
+
+Copyright (c) 2026 GitHub Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+    -->
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></symbol>
   </defs></svg>
   <header class="header">
     <div class="container header-inner">
@@ -1212,6 +1255,7 @@ form .choice-control, #whale-settings #whale-model-button {
         <a href="#reviews" data-nav="reviews">我的评价</a>
       </nav>
       <div class="header-actions">
+        <a class="github-link" href="https://github.com/Zimse12345/UJN-Food-Guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看济大恰饭指南源码（新窗口）" title="查看 GitHub 仓库"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
         <button class="button outline header-add" data-action="add-dish"><svg class="ui-icon" aria-hidden="true"><use href="#i-plus"/></svg>添加菜品</button>
         <button class="button primary header-rate" data-action="rate"><svg class="ui-icon" aria-hidden="true"><use href="#i-pen"/></svg>我要评分</button>
       </div>
@@ -1517,7 +1561,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</pre></details>
   </template>
-  <footer class="container footer"><a class="footer-brand" href="#discover">济大恰饭指南 <span>学生课程项目 · 非官方</span></a><div><button data-action="sources">资料与图片来源</button><button data-action="export">导出我的数据</button><button data-action="reset">清除本地数据</button><span>UJN FOOD GUIDE · v1.7.4 · 2026</span></div></footer>
+  <footer class="container footer"><a class="footer-brand" href="#discover">济大恰饭指南 <span>学生课程项目 · 非官方</span></a><div><a class="github-link" href="https://github.com/Zimse12345/UJN-Food-Guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看济大恰饭指南源码（新窗口）" title="查看 GitHub 仓库"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a><button data-action="sources">资料与图片来源</button><button data-action="export">导出我的数据</button><button data-action="reset">清除本地数据</button><span>UJN FOOD GUIDE · v1.7.4 · 2026</span></div></footer>
   <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><button type="button" class="close" data-close aria-label="关闭详情"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5L19 19M19 5L5 19"/></svg></button><div id="detail-content"></div></dialog>
   <dialog id="rate-dialog" aria-labelledby="rate-title"><button type="button" class="close" data-close aria-label="关闭评分"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5L19 19M19 5L5 19"/></svg></button><p class="section-kicker">SHARE YOUR TASTE</p><h2 id="rate-title">这一口，你打几分？</h2><p class="dialog-intro">记下口味和分量，方便下次选餐。</p><section id="rate-add-panel" hidden><button class="back-to-rating" type="button" data-action="back-to-rating">← 返回评分</button><div id="rate-add-host"></div></section><form id="rating-form"><div class="form-row"><label>食堂<select id="rate-canteen" required></select></label><div class="window-field"><div class="field-heading"><label for="rate-window">窗口</label><button type="button" class="inline-add-dish" data-action="rate-add-window"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>添加窗口</button></div><select id="rate-window" required></select></div></div><fieldset class="target-switch"><legend>评价对象</legend><label><input type="radio" name="target-type" value="dish" checked> 具体菜品</label><label><input type="radio" name="target-type" value="window"> 整个窗口</label></fieldset><div id="dish-field"><div class="field-heading"><label for="rate-dish">菜品</label><button type="button" class="inline-add-dish" data-action="rate-add-dish"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>添加菜品</button></div><select id="rate-dish" required></select></div><fieldset class="score-field"><legend>我的评分 <span>必选，1 到 5 星</span></legend><div id="stars" aria-describedby="rate-error" class="stars" role="group" aria-label="选择评分"></div><p id="score-label">点亮星星，说说你的感受</p></fieldset><label>给饭友的一句话 <span class="optional">选填</span><textarea id="rate-comment" rows="3" maxlength="200" placeholder="口味、分量、性价比，聊聊你在意的…"></textarea></label><details class="rating-extras"><summary>补充用餐信息 <span>选填，让评价更有参考</span></summary><div class="form-row"><label>实际花费（元）<input id="rate-cost" type="number" min="0.01" max="999" step="0.01" placeholder="例如 12"></label><label>分量感受<select id="rate-portion"><option value="">暂不选择</option><option>偏少</option><option>刚好</option><option>管饱</option></select></label></div><label>还会再吃吗？<select id="rate-again"><option value="">暂不选择</option><option value="yes">会，还想再吃</option><option value="no">暂时不会</option></select></label></details><div class="photo-field review-photo-field"><label for="rate-photos">用餐实拍 <span class="optional">最多 3 张，每张不超过 10 MB</span></label><input id="rate-photos" type="file" accept="image/jpeg,image/png,image/webp" multiple><div id="rate-photo-preview" class="review-photo-preview"></div><p id="rate-photo-hint" class="photo-help" role="status"></p></div><div class="form-bottom"><span id="rating-hint">同一对象可修改评分，不会重复计票</span><button class="button primary" type="submit">保存评价 ↗</button></div><p class="form-error" id="rate-error" role="alert"></p></form></dialog>
   <dialog id="info-dialog"><button type="button" class="close" data-close aria-label="关闭"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5L19 19M19 5L5 19"/></svg></button><div id="info-content"></div></dialog>
